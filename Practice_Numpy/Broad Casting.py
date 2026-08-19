@@ -1,5 +1,5 @@
 # BROADCASTING :
-#   - it allows the Numpy to perform operations on array.
+#   - it allows the Practice_Numpy to perform operations on array.
 #   - with different shapes and virtually expanding dimensions.
 #   - So they match the larger array shape.
 
